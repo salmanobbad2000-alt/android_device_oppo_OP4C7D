@@ -226,7 +226,7 @@ service cleanpcmdump /system/bin/autochmod.sh "cleanpcmdump"
 on property:sys.oppo.junkclean=1
     start cleanjunk
 
-service cleanjunk system/bin/sh /autochmod.sh "cleanjunk"
+service cleanjunk /system/bin/sh /system/bin/autochmod.sh "cleanjunk"
     class core
     user root
     disabled
@@ -234,7 +234,7 @@ service cleanjunk system/bin/sh /autochmod.sh "cleanjunk"
     oneshot
 
 
-service powerlog system/bin/sh /autochmod.sh "powerlog"
+service powerlog /system/bin/sh /system/bin/autochmod.sh "powerlog"
     class core
     user root
     disabled
