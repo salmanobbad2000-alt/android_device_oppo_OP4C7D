@@ -13,9 +13,6 @@ PRODUCT_CHARACTERISTICS := default
 # Rootdir
 PRODUCT_PACKAGES += \
     engineer_vendor_shell.sh \
-    init.oppo.face.sh \
-    init.oppo.face_calib.sh \
-    init.oppo.fingerprints.sh \
     init.oppo.kneuron.sh
 
 PRODUCT_PACKAGES += \
