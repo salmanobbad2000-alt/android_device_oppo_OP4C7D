@@ -65,10 +65,6 @@ DEVICE_PACKAGE_OVERLAYS += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.fingerprint.xml:system/etc/permissions/android.hardware.fingerprint.xml
 
-# Boot jars
-PRODUCT_BOOT_JARS += \
-    bloomos-mediatek
-    
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 28
 
