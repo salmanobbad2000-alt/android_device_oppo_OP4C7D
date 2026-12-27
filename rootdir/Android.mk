@@ -133,12 +133,12 @@ LOCAL_SRC_FILES := etc/fstab.enableswap
 LOCAL_MODULE_PATH := $(TARGET_ROOT_OUT)
 include $(BUILD_PREBUILT)
 
-#include $(CLEAR_VARS)
-#LOCAL_MODULE := init.vendor_mountlinks.rc
-#LOCAL_MODULE_CLASS := ETC
-#LOCAL_SRC_FILES := etc/init.vendor_mountlinks.rc
-#LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/init
-#include $(BUILD_PREBUILT)
+include $(CLEAR_VARS)
+LOCAL_MODULE := init.vendor_mountlinks.rc
+LOCAL_MODULE_CLASS := ETC
+LOCAL_SRC_FILES := etc/init.vendor_mountlinks.rc
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/etc/init
+include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
 LOCAL_MODULE := init.aee.system.rc
