@@ -55,7 +55,10 @@ PRODUCT_PACKAGES += \
 
 # System priv-apps
 PRODUCT_PACKAGES += \
-    ImsService
+    ImsService \
+    WfoService \
+    MtkCarrierConfig \
+    Stk1
 
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += \
