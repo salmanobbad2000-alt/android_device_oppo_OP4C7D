@@ -1987,3 +1987,16 @@ vendor/res/sound/testpattern1.wav
 # MediaTek IMS permission XML files
 etc/permissions/com.mediatek.ims.plugin.xml:system/etc/permissions/com.mediatek.ims.plugin.xml
 etc/permissions/privapp-permissions-mediatek.xml:system/etc/permissions/privapp-permissions-mediatek.xml
+system/framework/mediatek-telephony-base.jar
+system/framework/mediatek-telephony-common.jar
+system/framework/mediatek-ims-common.jar
+system/framework/mediatek-ims-extension-plugin.jar
+system/framework/mediatek-common.jar
+system/framework/mediatek-framework.jar
+system/framework/mediatek-framework-net.jar
+system/framework/mediatek-services.jar
+system/framework/mediatek-telecom-common.jar
+system/framework/mtk-wifi-service.jar
+system/framework/android.frameworks.fingerprintservice-V1.0-java.jar
+system/framework/vendor.oppo.hardware.biometrics.fingerprint-V2.1-java.jar
+system/framework/vendor.oppo.hardware.biometrics.fingerprintpay-V1.0-java.jar
