@@ -1983,3 +1983,7 @@ vendor/res/sound/CA2CA.ogg
 vendor/res/sound/CADetected.ogg
 vendor/res/sound/ringtone.wav
 vendor/res/sound/testpattern1.wav
+
+# MediaTek IMS permission XML files
+etc/permissions/com.mediatek.ims.plugin.xml:system/etc/permissions/com.mediatek.ims.plugin.xml
+etc/permissions/privapp-permissions-mediatek.xml:system/etc/permissions/privapp-permissions-mediatek.xml
